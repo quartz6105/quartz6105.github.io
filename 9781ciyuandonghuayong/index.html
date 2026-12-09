@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9781次元动画_二次元原创动画工作室_国漫番剧制作与IP孵化</title>
+<meta name="description" content="9781次元动画是专注原创二次元动画的工作室，提供番剧制作、角色设定、分镜演出与IP孵化服务，用色彩与想象力构建跨次元的动画世界。">
+<meta name="keywords" content="9781次元动画,二次元动画,原创番剧,国漫制作,IP孵化,角色设定,分镜演出">
+<meta name="author" content="9781次元动画">
+<meta name="theme-color" content="#4b3cf0">
+<link rel="canonical" href="https://www.9781dimension.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "9781次元动画",
+  "alternateName": "9781 Dimension Animation",
+  "url": "https://www.9781dimension.com/",
+  "description": "专注原创二次元动画的工作室，涵盖番剧制作、角色设定、分镜演出与IP孵化。",
+  "foundingDate": "2016-04-18",
+  "slogan": "让每个次元都被看见",
+  "knowsAbout": ["二次元动画", "原创番剧", "角色设定", "分镜演出", "IP孵化"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "addressRegion": "上海",
+    "streetAddress": "杨浦区创意园区"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "商务合作",
+    "email": "hello@9781dimension.com"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#4b3cf0;
+    --brand-2:#8a5cff;
+    --accent:#ff5fa2;
+    --accent-2:#19d3c5;
+    --ink:#1b1b2f;
+    --ink-2:#43436b;
+    --muted:#6b6b8c;
+    --line:#e3e2f3;
+    --bg:#f7f6ff;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(75,60,240,.12);
+    --radius:18px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:80px}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1200px 500px at 85% -10%, rgba(138,92,255,.18), transparent 60%),
+      radial-gradient(900px 420px at 5% 0%, rgba(25,211,197,.14), transparent 60%),
+      var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; height:auto; display:block}
+  a{color:inherit; text-decoration:none}
+  h1,h2,h3{line-height:1.3; margin:0 0 .6em}
+  h1{font-size:clamp(1.7rem,3.6vw,2.9rem); letter-spacing:.5px}
+  h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+  h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(100% - 2.4rem, var(--maxw)); margin-inline:auto}
+  .skip{position:absolute; left:-9999px; top:0; background:var(--brand); color:#fff; padding:.6rem 1rem; z-index:200; border-radius:0 0 10px 0}
+  .skip:focus{left:0}
+
+  /* ===== Header ===== */
+  header.site{
+    position:sticky; top:0; z-index:100;
+    background:rgba(247,246,255,.82);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    gap:1rem; min-height:68px;
+  }
+  .logo{
+    display:flex; align-items:center; gap:.55rem;
+    font-weight:800; font-size:1.12rem; letter-spacing:.3px;
+    color:var(--ink);
+  }
+  .logo .mark{
+    width:34px; height:34px; border-radius:11px; flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent-2) 55%,var(--accent));
+    display:grid; place-items:center; color:#fff; font-size:.78rem; font-weight:800;
+    box-shadow:0 6px 16px rgba(75,60,240,.35);
+  }
+  .logo .mark span{transform:translateY(-1px)}
+  nav ul{display:flex; gap:.35rem; list-style:none; margin:0; padding:0}
+  nav a{
+    display:block; padding:.5rem .8rem; border-radius:10px;
+    font-size:.94rem; color:var(--ink-2); font-weight:500;
+    transition:background .2s, color .2s, transform .2s;
+  }
+  nav a:hover,nav a:focus-visible{background:rgba(75,60,240,.1); color:var(--brand); outline:none}
+  nav a[aria-current="true"]{color:var(--brand); background:rgba(75,60,240,.12); font-weight:700}
+  .nav-tools{display:flex; align-items:center; gap:.5rem}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:.4rem;
+    border:none; cursor:pointer; font:inherit; font-weight:600;
+    padding:.62rem 1.15rem; border-radius:12px; transition:.22s ease;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2)); color:#fff; box-shadow:0 8px 20px rgba(75,60,240,.3)}
+  .btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px); box-shadow:0 12px 26px rgba(75,60,240,.42); outline:none}
+  .btn-ghost{background:#fff; color:var(--brand); border:1px solid var(--line)}
+  .btn-ghost:hover{border-color:var(--brand); background:rgba(75,60,240,.06)}
+  .burger{
+    display:none; width:44px; height:44px; border-radius:12px; border:1px solid var(--line);
+    background:#fff; cursor:pointer; padding:0; place-items:center;
+  }
+  .burger span{display:block; width:20px; height:2px; background:var(--ink); margin:3px auto; border-radius:2px; transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+  /* ===== Hero ===== */
+  .hero{padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(1.6rem,3vw,2.6rem)}
+  .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(1.4rem,3.5vw,3rem); align-items:center}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:.5rem;
+    background:rgba(255,95,162,.12); color:#c6276c;
+    font-size:.82rem; font-weight:700; letter-spacing:1px;
+    padding:.36rem .85rem; border-radius:999px; margin-bottom:1rem;
+  }
+  .eyebrow::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--accent)}
+  .hero p.lead{font-size:clamp(1rem,1.35vw,1.12rem); color:var(--ink-2); max-width:38em}
+  .hero-cta{display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1.4rem}
+  .hero-stats{display:flex; flex-wrap:wrap; gap:1.6rem; margin-top:1.8rem; padding-top:1.3rem; border-top:1px dashed var(--line)}
+  .hero-stats div strong{display:block; font-size:1.5rem; color:var(--brand); letter-spacing:.5px}
+  .hero-stats div span{font-size:.82rem; color:var(--muted)}
+  .hero-art{position:relative}
+  .hero-art .frame{
+    border-radius:26px; overflow:hidden; box-shadow:var(--shadow); border:1px solid #fff;
+    transform:rotate(-1.2deg); transition:transform .4s ease;
+  }
+  .hero-art .frame:hover{transform:rotate(0)}
+  .hero-art .frame img{aspect-ratio:4/3.2; object-fit:cover; width:100%}
+  .float-card{
+    position:absolute; right:-8px; bottom:-14px; background:#fff; border-radius:16px;
+    padding:.7rem .95rem; box-shadow:0 14px 30px rgba(27,27,47,.16); border:1px solid var(--line);
+    display:flex; align-items:center; gap:.6rem; font-size:.85rem; font-weight:600;
+  }
+  .float-card .dot{width:9px; height:9px; border-radius:50%; background:var(--accent-2); box-shadow:0 0 0 4px rgba(25,211,197,.18)}
+
+  /* ===== Section shell ===== */
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  .sec-head{max-width:760px; margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+  .sec-head .kicker{color:var(--brand); font-weight:700; font-size:.85rem; letter-spacing:2px}
+  .sec-head p{color:var(--ink-2)}
+
+  /* ===== Works ===== */
+  .filters{display:flex; flex-wrap:wrap; gap:.5rem; margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line); background:#fff; color:var(--ink-2);
+    border-radius:999px; padding:.42rem 1rem; font:inherit; font-size:.88rem; font-weight:600;
+    cursor:pointer; transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand); color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand); border-color:var(--brand); color:#fff; box-shadow:0 8px 18px rgba(75,60,240,.28)}
+  .chips{display:flex; flex-wrap:wrap; gap:.5rem; margin-bottom:1.2rem}
+  .grid-works{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1.3rem}
+  .work{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    overflow:hidden; box-shadow:0 4px 14px rgba(27,27,47,.05);
+    transition:transform .28s ease, box-shadow .28s ease, border-color .28s;
+    display:flex; flex-direction:column;
+  }
+  .work:hover,.work:focus-within{transform:translateY(-6px); box-shadow:var(--shadow); border-color:rgba(75,60,240,.4)}
+  .work .thumb{position:relative; overflow:hidden}
+  .work .thumb img{aspect-ratio:16/10; object-fit:cover; width:100%; transition:transform .5s ease}
+  .work:hover .thumb img{transform:scale(1.06)}
+  .work .tag{
+    position:absolute; left:.7rem; top:.7rem; background:rgba(27,27,47,.78); color:#fff;
+    font-size:.74rem; font-weight:700; letter-spacing:.5px; padding:.24rem .6rem; border-radius:8px; backdrop-filter:blur(4px);
+  }
+  .work .body{padding:1rem 1.05rem 1.15rem; display:flex; flex-direction:column; flex:1}
+  .work h3{margin:0 0 .35rem; font-size:1.05rem}
+  .work p{font-size:.9rem; color:var(--muted); margin:0 0 .9rem; flex:1}
+  .work .meta{display:flex; align-items:center; justify-content:space-between; gap:.6rem; font-size:.82rem; color:var(--muted)}
+  .like{
+    display:inline-flex; align-items:center; gap:.35rem; border:1px solid var(--line);
+    background:#fff; border-radius:999px; padding:.3rem .7rem; cursor:pointer;
+    font:inherit; font-size:.82rem; font-weight:600; color:var(--ink-2); transition:.2s;
+  }
+  .like:hover{border-color:var(--accent); color:var(--accent)}
+  .like[aria-pressed="true"]{background:rgba(255,95,162,.12); border-color:var(--accent); color:var(--accent)}
+  .like[aria-pressed="true"] .heart{transform:scale(1.15)}
+  .heart{transition:transform .25s; display:inline-block}
+  .empty-note{display:none; padding:1.2rem; text-align:center; color:var(--muted); background:#fff; border:1px dashed var(--line); border-radius:14px}
+
+  /* ===== Process / steps ===== */
+  .steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.1rem; counter-reset:step}
+  .step{
+    background:linear-gradient(180deg,#fff, #fbfaff); border:1px solid var(--line);
+    border-radius:var(--radius); padding:1.3rem 1.2rem; position:relative; transition:.25s;
+  }
+  .step:hover{transform:translateY(-4px); box-shadow:var(--shadow)}
+  .step::before{
+    counter-increment:step; content:"0" counter(step);
+    font-weight:800; color:var(--brand); opacity:.85; font-size:1.15rem; letter-spacing:1px;
+  }
+  .step h3{margin:.4rem 0 .5rem}
+  .step p{font-size:.9rem; color:var(--muted); margin:0}
+
+  /* ===== Story / split ===== */
+  .split{display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.4rem,3.5vw,3rem); align-items:center}
+  .split .pic{border-radius:22px; overflow:hidden; box-shadow:var(--shadow); border:1px solid #fff}
+  .split .pic img{aspect-ratio:1/1; object-fit:cover; width:100%}
+  .brand-points{list-style:none; padding:0; margin:1.2rem 0 0; display:grid; gap:.75rem}
+  .brand-points li{display:flex; gap:.7rem; align-items:flex-start; font-size:.95rem; color:var(--ink-2)}
+  .brand-points li::before{
+    content:"◆"; color:var(--accent-2); font-size:.7rem; line-height:1.9; flex:0 0 auto;
+  }
+
+  /* ===== Timeline ===== */
+  .timeline{position:relative; margin-top:1rem; padding-left:1.4rem}
+  .timeline::before{content:""; position:absolute; left:5px; top:6px; bottom:6px; width:2px; background:linear-gradient(180deg,var(--brand),var(--accent-2),var(--accent))}
+  .tl-item{position:relative; padding:0 0 1.5rem 1.3rem}
+  .tl-item::before{content:""; position:absolute; left:-1.4rem; top:.5rem; width:12px; height:12px; border-radius:50%; background:#fff; border:3px solid var(--brand); box-shadow:0 0 0 4px rgba(75,60,240,.12)}
+  .tl-item time{font-size:.82rem; font-weight:700; color:var(--brand); letter-spacing:1px}
+  .tl-item h3{margin:.25rem 0 .35rem}
+  .tl-item p{font-size:.92rem; color:var(--muted); margin:0}
+
+  /* ===== Voices ===== */
+  .voice-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:1.2rem}
+  .voice{
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:1.25rem;
+    transition:.25s; display:flex; flex-direction:column;
+  }
+  .voice:hover{border-color:rgba(75,60,240,.4); box-shadow:var(--shadow)}
+  .voice .who{display:flex; align-items:center; gap:.7rem; margin-bottom:.7rem}
+  .avatar{
+    width:42px; height:42px; border-radius:50%; flex:0 0 auto; display:grid; place-items:center;
+    color:#fff; font-weight:800; font-size:.9rem;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+  }
+  .voice .who strong{display:block; font-size:.94rem}
+  .voice .who span{font-size:.78rem; color:var(--muted)}
+  .voice blockquote{margin:0; font-size:.92rem; color:var(--ink-2)}
+  .voice .actions{display:flex; gap:.5rem; margin-top:1rem; flex-wrap:wrap}
+  .mini{
+    border:1px solid var(--line); background:#fff; border-radius:999px; cursor:pointer;
+    font:inherit; font-size:.78rem; font-weight:600; color:var(--ink-2); padding:.3rem .72rem; transition:.2s;
+  }
+  .mini:hover{border-color:var(--brand); color:var(--brand)}
+  .mini[aria-pressed="true"]{background:rgba(75,60,240,.1); border-color:var(--brand); color:var(--brand)}
+  .comment{
+    display:none; margin-top:.9rem; padding-top:.85rem; border-top:1px dashed var(--line);
+    font-size:.85rem; color:var(--muted);
+  }
+  .comment.open{display:block}
+  .comment p{margin:0 0 .5rem}
+  .comment .reply{background:var(--bg); border-radius:10px; padding:.55rem .7rem; margin-bottom:.4rem}
+
+  /* ===== FAQ ===== */
+  .faq{display:grid; gap:.7rem; max-width:900px}
+  .faq details{
+    background:#fff; border:1px solid var(--line); border-radius:14px; padding:0;
+    transition:.2s; overflow:hidden;
+  }
+  .faq details[open]{border-color:rgba(75,60,240,.4); box-shadow:0 8px 22px rgba(75,60,240,.09)}
+  .faq summary{
+    cursor:pointer; list-style:none; padding:1rem 1.15rem; font-weight:700; font-size:.98rem;
+    display:flex; justify-content:space-between; align-items:center; gap:1rem;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋"; color:var(--brand); font-weight:800; transition:transform .25s}
+  .faq details[open] summary::after{content:"－"}
+  .faq .ans{padding:0 1.15rem 1.1rem; color:var(--ink-2); font-size:.93rem}
+  .faq .ans p:last-child{margin:0}
+
+  /* ===== CTA / Contact ===== */
+  .cta-band{
+    background:linear-gradient(135deg, #2d2350, #4b3cf0 45%, #7a4bff 78%, #ff5fa2);
+    border-radius:26px; color:#fff; padding:clamp(1.8rem,4vw,3rem);
+    display:grid; grid-template-columns:1.3fr .7fr; gap:1.6rem; align-items:center;
+    box-shadow:0 22px 50px rgba(75,60,240,.35);
+  }
+  .cta-band h2{color:#fff}
+  .cta-band p{color:rgba(255,255,255,.86); margin-bottom:0; max-width:44em}
+  .cta-band .buttons{display:flex; flex-direction:column; gap:.7rem}
+  .cta-band .btn-ghost{background:rgba(255,255,255,.14); color:#fff; border-color:rgba(255,255,255,.4)}
+  .cta-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+  /* ===== Footer ===== */
+  footer.site{background:#171628; color:#c9c8e0; padding:2.6rem 0 1.4rem; margin-top:2rem}
+  .foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:1.6rem}
+  footer.site h3{color:#fff; font-size:.98rem; margin-bottom:.9rem}
+  footer.site a{color:#c9c8e0; font-size:.9rem; transition:.2s}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none; padding:0; margin:0; display:grid; gap:.5rem}
+  .foot-brand .logo{color:#fff; margin-bottom:.8rem}
+  .foot-brand p{font-size:.88rem; color:#a4a2c4; max-width:30em}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12); margin-top:1.8rem; padding-top:1.1rem;
+    display:flex; flex-wrap:wrap; gap:.8rem; justify-content:space-between; font-size:.82rem; color:#8e8cb0;
+  }
+
+  /* ===== Toast & top ===== */
+  .toast{
+    position:fixed; left:50%; bottom:28px; transform:translate(-50%,140%);
+    background:#1b1b2f; color:#fff; padding:.7rem 1.2rem; border-radius:12px;
+    font-size:.9rem; font-weight:600; z-index:300; transition:transform .35s ease; box-shadow:0 14px 34px rgba(0,0,0,.3);
+    max-width:88vw;
+  }
+  .toast.show{transform:translate(-50%,0)}
+  #toTop{
+    position:fixed; right:18px; bottom:22px; width:46px; height:46px; border-radius:14px;
+    border:none; cursor:pointer; background:var(--brand); color:#fff; font-size:1.15rem;
+    box-shadow:0 12px 26px rgba(75,60,240,.4); opacity:0; pointer-events:none; transition:.3s; z-index:120;
+  }
+  #toTop.show{opacity:1; pointer-events:auto}
+  #toTop:hover{background:var(--brand-2); transform:translateY(-3px)}
+
+  /* ===== Responsive ===== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-art{order:-1; max-width:660px}
+    .split{grid-template-columns:1fr}
+    .cta-band{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:860px){
+    .burger{display:grid}
+    nav#primary{
+      display:none; position:absolute; left:0; right:0; top:100%;
+      background:rgba(247,246,255,.98); border-bottom:1px solid var(--line);
+      padding:.6rem 1rem 1rem; box-shadow:0 18px 30px rgba(27,27,47,.1);
+    }
+    nav#primary.open{display:block}
+    nav#primary ul{flex-direction:column; gap:.15rem}
+    nav#primary a{padding:.7rem .8rem; font-size:.98rem}
+    .nav .btn-primary{display:none}
+  }
+  @media (max-width:560px){
+    body{font-size:15px}
+    .hero-stats{gap:1.1rem}
+    .hero-stats div strong{font-size:1.25rem}
+    .float-card{position:static; margin-top:.8rem; justify-content:center}
+    .foot-grid{grid-template-columns:1fr}
+    .wrap{width:calc(100% - 1.6rem)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important; animation:none !important; scroll-behavior:auto !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="9781次元动画 首页">
+      <span class="mark" aria-hidden="true"><span>9781</span></span>
+      <span>9781次元动画</span>
+    </a>
+    <nav id="primary" aria-label="主导航">
+      <ul>
+        <li><a href="#works">作品集</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#studio">关于工作室</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#voices">观众回声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">商务合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-primary" href="#contact">洽谈合作</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primary">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创二次元动画工作室</span>
+        <h1 id="hero-title">9781次元动画：用色彩与想象力打开下一个次元</h1>
+        <p class="lead">9781次元动画是一家专注原创二次元动画的内容工作室。从一行角色设定到一集完整番剧，我们以分镜演出为骨、以美术色彩为魂，把轻盈的日常、热血的冒险与细腻的情绪，编织成观众愿意反复回看的动画世界。</p>
+        <p class="lead">我们相信，好的次元动画不只是画面漂亮，更要在三分钟内让观众记住角色的呼吸。9781次元动画以稳定的年番产能、可复用的角色资产与开放的世界观，持续输出可以陪伴观众成长的原创作品。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览原创作品</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>42</strong><span>部原创短片与番剧</span></div>
+          <div><strong>1860万</strong><span>全平台累计播放</span></div>
+          <div><strong>9年</strong><span>二次元动画制作经验</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1100&q=80" alt="9781次元动画工作室的二次元插画氛围场景，蓝紫色调的光影与角色剪影" width="1100" height="880" fetchpriority="high">
+        </div>
+        <div class="float-card"><span class="dot"></span>新番《星轨回声》制作中</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WORKS</span>
+        <h2 id="works-title">9781次元动画原创作品集</h2>
+        <p>按题材筛选，看看 9781次元动画如何在不同类型里保持统一的视觉语言。点击标签即可实时过滤，作品卡片支持点赞与收藏，方便你把喜欢的二次元动画放进自己的追番清单。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="按题材筛选作品">
+        <button class="chip" data-filter="all" aria-pressed="true">全部题材</button>
+        <button class="chip" data-filter="奇幻" aria-pressed="false">奇幻冒险</button>
+        <button class="chip" data-filter="日常" aria-pressed="false">治愈日常</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻机甲</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑推理</button>
+      </div>
+
+      <div class="grid-works" id="workGrid">
+        <article class="work" data-cat="奇幻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=800&q=80" alt="原创奇幻番剧《星轨回声》主角在紫色夜空下的二次元插画场景" loading="lazy" width="800" height="500">
+            <span class="tag">奇幻 / 番剧</span>
+          </div>
+          <div class="body">
+            <h3>星轨回声</h3>
+            <p>以平行次元为舞台，讲述少女用声音修补破碎星轨的故事。9781次元动画在色彩脚本上采用青紫渐变，营造漂浮感。</p>
+            <div class="meta">
+              <span>2026 · 12集</span>
+              <button class="like" type="button" data-count="1286" aria-pressed="false"><span class="heart">♥</span><span class="num">1286</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=800&q=80" alt="治愈日常番剧《放学后的第九档》里夕阳下的教室与二次元角色剪影" loading="lazy" width="800" height="500">
+            <span class="tag">日常 / 短片</span>
+          </div>
+          <div class="body">
+            <h3>放学后的第九档</h3>
+            <p>一间快要被撤销的社团教室，四个不愿散场的少年。9781次元动画用缓慢的镜头与留白，记录普通到珍贵的日常。</p>
+            <div class="meta">
+              <span>2025 · 8集</span>
+              <button class="like" type="button" data-count="964" aria-pressed="false"><span class="heart">♥</span><span class="num">964</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="科幻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=80" alt="科幻机甲题材《铁翼第七区》中的未来城市与光轨，二次元赛博氛围" loading="lazy" width="800" height="500">
+            <span class="tag">科幻 / 番剧</span>
+          </div>
+          <div class="body">
+            <h3>铁翼第七区</h3>
+            <p>在被风暴包裹的悬浮城，机械师与旧式机甲共同寻找天空的出口。作画强调金属反光与高速运镜的节奏感。</p>
+            <div class="meta">
+              <span>2025 · 10集</span>
+              <button class="like" type="button" data-count="1573" aria-pressed="false"><span class="heart">♥</span><span class="num">1573</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=80" alt="悬疑推理短片《雾里的第9781号信》中夜晚街道与霓虹灯牌氛围" loading="lazy" width="800" height="500">
+            <span class="tag">悬疑 / 短片</span>
+          </div>
+          <div class="body">
+            <h3>雾里的第9781号信</h3>
+            <p>一封寄错地址的信，牵出小镇十年的秘密。9781次元动画在分镜上用大量阴影切割，强化悬疑叙事的压迫感。</p>
+            <div class="meta">
+              <span>2024 · 6集</span>
+              <button class="like" type="button" data-count="712" aria-pressed="false"><span class="heart">♥</span><span class="num">712</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="奇幻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="奇幻动画《藏书塔的守夜人》中的古老图书馆与暖色灯光" loading="lazy" width="800" height="500">
+            <span class="tag">奇幻 / 剧场版</span>
+          </div>
+          <div class="body">
+            <h3>藏书塔的守夜人</h3>
+            <p>会说话的书籍与不会遗忘的守夜人，在时间尽头守着一座塔。美术以暖金色为底，强调纸张与光的质感。</p>
+            <div class="meta">
+              <span>2024 · 剧场版</span>
+              <button class="like" type="button" data-count="1105" aria-pressed="false"><span class="heart">♥</span><span class="num">1105</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80" alt="治愈日常动画《春风与旧单车》中的花与单车，清新二次元色调" loading="lazy" width="800" height="500">
+            <span class="tag">日常 / 短片</span>
+          </div>
+          <div class="body">
+            <h3>春风与旧单车</h3>
+            <p>毕业季的四分钟短片，用一辆旧单车串起三段告别。9781次元动画以低饱和水彩质感处理回忆段落。</p>
+            <div class="meta">
+              <span>2023 · 短片</span>
+              <button class="like" type="button" data-count="538" aria-pressed="false"><span class="heart">♥</span><span class="num">538</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" role="status">该题材暂时没有新作品，试试切换到「全部题材」。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">PROCESS</span>
+        <h2 id="process-title">一部二次元动画是这样诞生的</h2>
+        <p>9781次元动画把制作拆成四个可以互相咬合的阶段，既保证番剧周期稳定，也让创作者在同一套语言里自由发挥。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>世界观与角色设定</h3>
+          <p>先从一句话的核心创意出发，确定次元的规则、角色的欲望与弱点，再产出三视图与表情包，让角色在纸上先活起来。</p>
+        </div>
+        <div class="step">
+          <h3>分镜与演出设计</h3>
+          <p>把剧本拆成镜头节奏，标注机位、时间与情绪拐点。9781次元动画强调演出要有呼吸感，留给观众情绪的落点。</p>
+        </div>
+        <div class="step">
+          <h3>原画与色彩脚本</h3>
+          <p>原画负责动作的重量，色彩脚本负责情绪的温度。我们为每个场景建立独立色板，确保跨集数观看时视觉仍然统一。</p>
+        </div>
+        <div class="step">
+          <h3>合成与声音收尾</h3>
+          <p>摄影合成处理光效与景深，配音与配乐同步推进。最后一帧输出前，团队会完整通看，确认每个次元都成立。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO -->
+  <section id="studio" aria-labelledby="studio-title">
+    <div class="wrap split">
+      <div>
+        <span class="kicker" style="color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:2px">STUDIO</span>
+        <h2 id="studio-title" style="margin-top:.4rem">关于 9781次元动画</h2>
+        <p>9781次元动画成立于 2016 年，最早只是四个动画爱好者在出租屋里做的一支三分钟短片。九年过去，团队从四人扩展到三十余人，依然保留着最初的工作方式：先想清楚角色为什么这样做，再讨论画面怎么拍。</p>
+        <p>我们把自己定位成一家「以角色为中心」的动画工作室。无论是奇幻冒险还是校园日常，9781次元动画都希望观众在关掉屏幕之后，还能记得某个角色的语气与眼神。</p>
+        <ul class="brand-points">
+          <li><strong>原创优先：</strong>坚持自有 IP 开发，从设定到成片保持完整创作权，让二次元动画的表达不被过度压缩。</li>
+          <li><strong>色彩叙事：</strong>建立可复用的色彩脚本体系，用色温变化替代台词，完成情绪的传递。</li>
+          <li><strong>工业与手作并行：</strong>以标准化流程保障产能，同时为关键镜头保留手绘的不可替代性。</li>
+          <li><strong>开放共创：</strong>与画师、配音、音乐人长期合作，把外部灵感带进工作室的日常。</li>
+        </ul>
+      </div>
+      <div class="pic">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="9781次元动画工作室成员围坐讨论分镜与角色设定的创作场景" loading="lazy" width="900" height="900">
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">JOURNEY</span>
+        <h2 id="journey-title">9781次元动画的成长年轮</h2>
+        <p>从一支短片到稳定的番剧产能，每一步都留下了具体的时间坐标。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2016">2016</time>
+          <h3>四个人与第一支短片</h3>
+          <p>《次元的门缝》上线，三分钟的手绘短片获得第一批观众，也确定了工作室的名字与方向。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2019">2019</time>
+          <h3>建立色彩脚本体系</h3>
+          <p>团队开始为每个项目建立独立色板，把「情绪」写进制作流程，二次元动画的视觉辨识度逐渐形成。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2021">2021</time>
+          <h3>首部年番《夜航次元》</h3>
+          <p>第一次完成十二集体量的连续叙事，在产能与质量之间找到平衡点，也积累了可复用的角色资产库。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2023">2023</time>
+          <h3>短片《春风与旧单车》</h3>
+          <p>转向更轻的表达，用四分钟讲完一场告别，验证了慢节奏日常向内容同样能获得广泛共鸣。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026">2026</time>
+          <h3>《星轨回声》进入制作</h3>
+          <p>以平行次元为舞台的新番正式启动，9781次元动画尝试把声音设计前置到分镜阶段，让画面与听觉同步生长。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">VOICES</span>
+        <h2 id="voices-title">来自次元另一侧的观众回声</h2>
+        <p>这些是观众在放映会与线上留下的真实反馈片段。你可以点赞，也可以展开评论区看看大家怎么聊 9781次元动画。</p>
+      </div>
+      <div class="voice-grid" id="voiceGrid">
+        <article class="voice">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><strong>林小满</strong><span>追番 6 年 · 上海</span></div>
+          </div>
+          <blockquote>《星轨回声》第一集的光影让我暂停了好几次。9781次元动画最厉害的地方，是它愿意让画面安静下来，让人物有时间呼吸。</blockquote>
+          <div class="actions">
+            <button class="mini" type="button" data-like aria-pressed="false">♥ 有帮助 <span class="c">86</span></button>
+            <button class="mini" type="button" data-toggle-comment aria-expanded="false" aria-controls="cm1">展开评论</button>
+          </div>
+          <div class="comment" id="cm1">
+            <div class="reply">回复 @橙色汽水：同感，那段没有台词的三十秒处理得非常克制。</div>
+            <p>橙色汽水：色彩脚本真的好，青紫渐变一看就知道是他们家。</p>
+          </div>
+        </article>
+
+        <article class="voice">
+          <div class="who">
+            <span class="avatar" aria-hidden="true" style="background:linear-gradient(135deg,var(--accent),var(--accent-2))">周</span>
+            <div><strong>周野</strong><span>独立画师 · 成都</span></div>
+          </div>
+          <blockquote>《铁翼第七区》的机甲运镜很讲究重量感，不会为了炫技把镜头甩得头晕。作为画师我很清楚这种克制有多难。</blockquote>
+          <div class="actions">
+            <button class="mini" type="button" data-like aria-pressed="false">♥ 有帮助 <span class="c">124</span></button>
+            <button class="mini" type="button" data-toggle-comment aria-expanded="false" aria-controls="cm2">展开评论</button>
+          </div>
+          <div class="comment" id="cm2">
+            <div class="reply">回复 @画到凌晨三点：后期合成也很加分，金属反光没有廉价感。</div>
+            <p>画到凌晨三点：机甲设定集什么时候出，想收藏。</p>
+          </div>
+        </article>
+
+        <article class="voice">
+          <div class="who">
+            <span class="avatar" aria-hidden="true" style="background:linear-gradient(135deg,var(--brand-2),var(--brand))">陈</span>
+            <div><strong>陈一尧</strong><span>高校动画社 · 武汉</span></div>
+          </div>
+          <blockquote>我们社团拿《放学后的第九档》做拉片分析，发现它几乎没有大场面，却靠细节把情绪堆起来了。这才是日常向二次元动画的功夫。</blockquote>
+          <div class="actions">
+            <button class="mini" type="button" data-like aria-pressed="false">♥ 有帮助 <span class="c">52</span></button>
+            <button class="mini" type="button" data-toggle-comment aria-expanded="false" aria-controls="cm3">展开评论</button>
+          </div>
+          <div class="comment" id="cm3">
+            <div class="reply">回复 @下雨不画图：教室那个长镜头我们逐帧看了三遍。</div>
+            <p>下雨不画图：求一份拉片笔记参考。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 9781次元动画的常见问题</h2>
+        <p>合作、授权、投稿与观影相关的疑问，先在这里找找答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>9781次元动画接受外部投稿或联合开发吗？</summary>
+          <div class="ans"><p>接受。我们长期欢迎原创故事、角色设定与分镜提案，尤其期待带有清晰情绪命题的二次元动画企划。请通过页面底部的商务邮箱提交一页纸提案，包含核心设定、目标受众与预估体量，我们会在十个工作日内回复。</p></div>
+        </details>
+        <details>
+          <summary>作品可以用于个人二创或社团放映吗？</summary>
+          <div class="ans"><p>非商业性质的二创与校园社团放映，在注明「9781次元动画」出处的前提下可以免费使用。涉及商业放映、衍生周边或平台搬运，请提前取得书面授权，我们会提供标准授权模板并说明使用边界。</p></div>
+        </details>
+        <details>
+          <summary>新番《星轨回声》什么时候上线？</summary>
+          <div class="ans"><p>《星轨回声》目前处于原画与色彩脚本制作阶段，计划在 2026 年冬季先行放出一支三分钟概念短片，正片排期将在官方渠道首发。你可以关注作品卡片上的更新状态，或订阅工作室的月度制作手记。</p></div>
+        </details>
+        <details>
+          <summary>工作室会招聘新人原画或分镜吗？</summary>
+          <div class="ans"><p>会。9781次元动画每年开放两次新人招募，重视作品集里的叙事完整度而非单纯的技术炫技。即使暂时没有岗位，我们也欢迎你把作品发来，进入人才库后会优先联系。</p></div>
+        </details>
+        <details>
+          <summary>怎样联系 9781次元动画进行品牌合作？</summary>
+          <div class="ans"><p>请使用下方商务合作入口，说明合作类型、时间窗口与预期形式。我们更倾向于与调性相符、愿意尊重创作节奏的品牌长期合作，而不是一次性的曝光采购。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">和 9781次元动画一起，做下一部被记住的动画</h2>
+          <p>无论你带着一个故事、一套角色，还是一份想合作的心意，我们都愿意先听你说完。9781次元动画期待与创作者、平台与品牌一起，把二次元的边界再往前推一点。</p>
+        </div>
+        <div class="buttons">
+          <button class="btn btn-primary" id="copyMail" type="button" style="background:#fff;color:var(--brand)">复制商务邮箱</button>
+          <button class="btn btn-ghost" id="submitBtn" type="button">打开投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="mark" aria-hidden="true"><span>9781</span></span>
+          <span>9781次元动画</span>
+        </a>
+        <p>9781次元动画，专注原创二次元动画与 IP 孵化的内容工作室。让每个次元都被看见，让每个角色都有被记住的理由。</p>
+      </div>
+      <div>
+        <h3>作品与内容</h3>
+        <ul>
+          <li><a href="#works">原创作品集</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#journey">发展历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li><a href="#studio">工作室介绍</a></li>
+          <li><a href="#voices">观众回声</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络方式</h3>
+        <ul>
+          <li><a href="mailto:hello@9781dimension.com">hello@9781dimension.com</a></li>
+          <li><a href="#contact">商务合作入口</a></li>
+          <li>上海 · 杨浦区创意园区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 9781次元动画 · 保留所有权利</span>
+      <span>二次元动画 / 原创番剧 / 角色设定 / 分镜演出 / IP 孵化</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var primary = document.getElementById('primary');
+  burger.addEventListener('click', function () {
+    var open = primary.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  primary.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 860) {
+      primary.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(primary.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+
+  /* ---------- Work filters ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      var shown = 0;
+      works.forEach(function (w) {
+        var ok = f === 'all' || w.getAttribute('data-cat') === f;
+        w.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      });
+      emptyNote.style.display = shown === 0 ? 'block' : 'none';
+      toast(shown === 0 ? '该题材暂无作品' : '已筛选出 ' + shown + ' 部作品');
+    });
+  });
+
+  /* ---------- Likes (works) ---------- */
+  document.querySelectorAll('.like').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var next = on ? base : base + 1;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.querySelector('.num').textContent = next;
+      if (!on) toast('已加入你的喜欢');
+    });
+  });
+
+  /* ---------- Voice likes ---------- */
+  document.querySelectorAll('[data-like]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var c = btn.querySelector('.c');
+      var n = parseInt(c.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      c.textContent = on ? n - 1 : n + 1;
+    });
+  });
+
+  /* ---------- Comment toggles ---------- */
+  document.querySelectorAll('[data-toggle-comment]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var box = document.getElementById(btn.getAttribute('aria-controls'));
+      var open = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起评论' : '展开评论';
+    });
+  });
+
+  /* ---------- Share ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function () {
+    var data = { title: document.title, text: '9781次元动画 · 原创二次元动画工作室', url: location.href };
+    if (navigator.share) {
+      navigator.share(data).catch(function () {});
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(location.href).then(function () {
+        toast('链接已复制，欢迎分享这本页');
+      }).catch(function () {
+        toast('分享提示：请手动复制地址栏链接');
+      });
+    } else {
+      toast('分享提示：请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- Copy email ---------- */
+  document.getElementById('copyMail').addEventListener('click', function () {
+    var mail = 'hello@9781dimension.com';
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(mail).then(function () {
+        toast('商务邮箱已复制：' + mail);
+      }).catch(function () {
+        toast('请手动复制：' + mail);
+      });
+    } else {
+      toast('请手动复制：' + mail);
+    }
+  });
+
+  /* ---------- Submit entry modal (simple prompt-free) ---------- */
+  document.getElementById('submitBtn').addEventListener('click', function () {
+    toast('投稿入口已开启：请把一页纸提案发送至 hello@9781dimension.com');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 520) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
