@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂无人极品_天堂无人极品品牌官网_无人极品装备与典藏</title>
+<meta name="description" content="天堂无人极品品牌官网，专注无人极品装备典藏、稀有道具鉴赏与玩家社群服务，提供极品装备资讯、收藏指南与线下体验活动。">
+<meta name="keywords" content="天堂无人极品,无人极品装备,极品典藏,稀有道具">
+<link rel="canonical" href="https://www.tiantangwurenjipin.com/">
+<meta property="og:title" content="天堂无人极品_天堂无人极品品牌官网_无人极品装备与典藏">
+<meta property="og:description" content="天堂无人极品品牌官网，专注无人极品装备典藏、稀有道具鉴赏与玩家社群服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "天堂无人极品",
+  "alternateName": "无人极品",
+  "description": "天堂无人极品是专注于无人极品装备典藏与稀有道具鉴赏的品牌，提供极品装备资讯、收藏指南与社群活动。",
+  "url": "https://www.tiantangwurenjipin.com/",
+  "logo": "https://www.tiantangwurenjipin.com/logo.png",
+  "sameAs": ["https://www.tiantangwurenjipin.com/community"]
+}
+</script>
+<style>
+:root{
+  --ink:#16202e;
+  --ink-soft:#3d4b5f;
+  --brand:#0f6f6c;
+  --brand-deep:#0a4f4d;
+  --brand-light:#d8f0ee;
+  --accent:#d98324;
+  --accent-soft:#fbe9d2;
+  --paper:#f6f9f9;
+  --line:#dbe5e5;
+  --shadow:0 10px 30px rgba(15,60,60,.10);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand-deep);}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-light);color:var(--brand-deep);
+  border:none;border-radius:10px;padding:.5rem .8rem;font-size:1.1rem;cursor:pointer;
+}
+.header-cta{
+  display:inline-block;background:var(--accent);color:#fff;font-weight:700;
+  padding:.5rem 1.05rem;border-radius:999px;font-size:.9rem;transition:.2s;
+}
+.header-cta:hover{background:#bf6f14;color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 85% 12%,rgba(217,131,36,.16),transparent 45%),
+    radial-gradient(circle at 10% 90%,rgba(15,111,108,.20),transparent 50%),
+    linear-gradient(160deg,#0b3a39,#0f6f6c 60%,#128f86);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(3rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -45% auto;width:60%;height:80%;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;position:relative;z-index:1;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#e9fbf8;font-size:.82rem;font-weight:700;letter-spacing:.06em;
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);
+  line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd9a5;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#d9f2ef;margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:2px solid transparent;transition:.22s;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#fff;color:var(--brand-deep);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent;}
+.btn-ghost:hover{background:#fff;color:var(--brand-deep);border-color:#fff;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd9a5;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#c6e8e3;letter-spacing:.04em;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:22px;padding:1rem;box-shadow:0 18px 40px rgba(0,0,0,.18);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-card figcaption{
+  margin-top:.8rem;font-size:.85rem;color:#e3f6f3;text-align:center;letter-spacing:.03em;
+}
+
+/* Section base */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.kicker{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.18em;
+  text-transform:uppercase;margin:0 0 .4rem;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.35;margin:0 0 .7rem;color:var(--ink);
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem;}
+.alt-bg{background:#fff;border-block:1px solid var(--line);}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.about-copy h2{font-size:clamp(1.35rem,2.5vw,1.9rem);margin:0 0 1rem;}
+.about-copy p{color:var(--ink-soft);margin:0 0 1rem;font-size:.98rem;}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem;}
+.check-list li{position:relative;padding-left:1.7rem;font-size:.95rem;color:var(--ink);}
+.check-list li::before{
+  content:"◆";position:absolute;left:0;top:.05em;color:var(--accent);font-size:.85rem;
+}
+
+/* Cards / collection */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfdedd;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;
+  background:var(--accent-soft);color:#8a4c08;padding:.18rem .6rem;border-radius:6px;
+  margin-bottom:.6rem;align-self:flex-start;
+}
+.card h3{font-size:1.06rem;margin:0 0 .5rem;line-height:1.45;}
+.card p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem;flex:1;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:#5c6b7a;}
+.like-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .75rem;font-size:.82rem;font-weight:700;
+  cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* Feature strip */
+.feature-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;transition:.25s;
+}
+.feature:hover{box-shadow:var(--shadow);border-color:#bfdedd;}
+.feature .num{
+  font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.14em;display:block;margin-bottom:.5rem;
+}
+.feature h3{font-size:1rem;margin:0 0 .5rem;}
+.feature p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+
+/* Journey / timeline */
+.timeline{position:relative;margin-top:1.6rem;padding-left:1.4rem;border-left:2px dashed #b9d8d6;}
+.timeline-item{padding:0 0 1.7rem 1.2rem;position:relative;}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.1rem;top:.35rem;width:.85rem;height:.85rem;
+  background:var(--brand);border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline-item time{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.06em;}
+.timeline-item h3{font-size:1.02rem;margin:.3rem 0 .4rem;}
+.timeline-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{max-width:52rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .ico{color:var(--brand);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{max-height:20rem;}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 65%,#13998f);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:0 0 .6rem;}
+.cta-band p{margin:0;color:#d3efeb;font-size:.94rem;}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 12rem;min-width:0;padding:.72rem .95rem;border-radius:999px;border:2px solid transparent;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.sub-form input:focus{outline:none;border-color:var(--accent);}
+.sub-form button{border:none;}
+.form-note{font-size:.8rem;color:#bfe6e1;margin-top:.6rem;min-height:1.2em;}
+
+/* Comments */
+.comments{max-width:56rem;}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin-bottom:.8rem;}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem;}
+.avatar{
+  width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;font-size:.85rem;
+}
+.comment-head b{font-size:.92rem;}
+.comment-head span{font-size:.78rem;color:#7b8896;}
+.comment p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.comment-actions{margin-top:.6rem;display:flex;gap:.5rem;}
+.mini-btn{
+  border:none;background:transparent;color:var(--brand-deep);font-size:.82rem;font-weight:700;
+  cursor:pointer;padding:.2rem .3rem;border-radius:6px;transition:.2s;
+}
+.mini-btn:hover{background:var(--brand-light);}
+.hidden-comment{display:none;}
+
+/* Footer */
+.site-footer{background:#0c2f2e;color:#c8ded8;padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.05em;}
+.site-footer p{margin:0 0 .8rem;color:#a9c7c1;font-size:.86rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c8ded8;font-size:.86rem;}
+.site-footer a:hover{color:#ffd9a5;}
+.footer-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;margin-bottom:.8rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#8fb2ac;
+}
+.footer-bottom a{color:#8fb2ac;}
+
+/* Utilities: toast, back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.cta-band{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.15rem;}
+  .nav a{padding:.7rem .9rem;border-radius:10px;}
+  .nav-toggle{display:inline-block;}
+  .header-cta{display:none;}
+  .grid-3{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (max-width:480px){
+  .feature-list{grid-template-columns:1fr;}
+  .btn{width:100%;text-align:center;}
+  .hero-actions{flex-direction:column;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="天堂无人极品首页">
+      <span class="logo-mark" aria-hidden="true">天</span>
+      天堂无人极品
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#collection">极品典藏</a></li>
+        <li><a href="#guide">鉴赏指南</a></li>
+        <li><a href="#journey">品牌历程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">社群互动</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#community">加入典藏社群</a>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">无人极品 · 稀有典藏品牌</span>
+        <h1 id="hero-title">天堂无人极品，<em>把无人问津的稀有</em>变成值得典藏的记忆</h1>
+        <p class="lead">天堂无人极品深耕无人极品装备与稀有道具领域，以严谨的鉴赏标准、透明的收藏体系与活跃的玩家社群，让每一件无人极品都拥有被看见、被记录、被传承的机会。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">浏览极品典藏</a>
+          <a class="btn btn-ghost" href="#guide">了解鉴赏标准</a>
+        </div>
+        <div class="hero-stats" aria-label="品牌数据">
+          <div><b>1,280+</b><span>典藏条目收录</span></div>
+          <div><b>36</b><span>城市藏家社群</span></div>
+          <div><b>9年</b><span>无人极品研究积累</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="天堂无人极品典藏空间中的稀有装备陈列柜" width="900" height="675" loading="eager">
+        <figcaption>典藏空间实景 · 无人极品陈列区</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="天堂无人极品鉴赏团队正在进行稀有道具档案整理" width="900" height="720" loading="lazy">
+      <div class="about-copy">
+        <p class="kicker">品牌理念</p>
+        <h2 id="about-title">让无人极品，成为有据可循的典藏</h2>
+        <p>天堂无人极品创立于对稀有与冷门的长期观察。我们相信，所谓无人极品，并不是被遗忘的边缘物件，而是尚未被主流叙事充分理解的收藏方向。品牌以档案化的方式整理无人极品装备的来源、工艺与流传路径，为每一位藏家提供可查、可比、可交流的依据。</p>
+        <p>从装备纹理到附魔痕迹，从版本更迭到持有记录，天堂无人极品坚持用克制而专业的态度完成每一次品鉴。我们不追逐短期热度，而是把注意力放在无人极品的长期价值与情感联结上，让收藏回到人与物之间的真实关系。</p>
+        <ul class="check-list">
+          <li>建立无人极品分级档案，逐件记录特征与流转信息</li>
+          <li>由资深鉴赏顾问提供一对一收藏方向建议</li>
+          <li>定期发布无人极品市场观察与稀有度解析</li>
+          <li>组织线下藏家见面会，促成真实交流与互换</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collection -->
+  <section id="collection" class="alt-bg" aria-labelledby="collection-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">极品典藏</p>
+        <h2 id="collection-title">本期无人极品典藏精选</h2>
+        <p>以下条目均来自天堂无人极品典藏档案库，覆盖装备、道具与纪念物三大方向。可按类别筛选，查看每一件无人极品的稀有特征与收藏要点。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="典藏类别筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="gear" type="button">极品装备</button>
+        <button class="chip" data-filter="item" type="button">稀有道具</button>
+        <button class="chip" data-filter="memo" type="button">纪念藏品</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="gear">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=70" alt="天堂无人极品·霜纹长刃装备细部纹理展示" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">极品装备</span>
+            <h3>霜纹长刃 · 无人问津的冷门极品</h3>
+            <p>刃身霜纹自然过渡，附魔节点完整保留。在天堂无人极品的档案中，这类低流通高完成度的装备，往往比热门款更具研究价值。</p>
+            <div class="card-foot">
+              <span>典藏编号 TT-0182</span>
+              <button class="like-btn" type="button" data-count="86" aria-pressed="false">♡ <span>86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="item">
+          <img src="https://images.unsplash.com/photo-1614732414444-096e5f1122d5?auto=format&fit=crop&w=700&q=70" alt="天堂无人极品·星屑结晶稀有道具在展柜中的光影效果" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">稀有道具</span>
+            <h3>星屑结晶 · 记录一次版本迁徙</h3>
+            <p>结晶内部的层状结构保存了特殊时期的能量残留。天堂无人极品将其列为观测级稀有道具，适合作为版本研究的实物样本。</p>
+            <div class="card-foot">
+              <span>典藏编号 TT-0219</span>
+              <button class="like-btn" type="button" data-count="64" aria-pressed="false">♡ <span>64</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="memo">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="天堂无人极品·纪念徽章与手写档案卡并列摆放" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">纪念藏品</span>
+            <h3>初代藏家徽章 · 无人极品的起点</h3>
+            <p>首批天堂无人极品藏家专属徽章，背面刻有独立编号。它标记了品牌从兴趣小组走向系统典藏的关键一步。</p>
+            <div class="card-foot">
+              <span>典藏编号 TT-0007</span>
+              <button class="like-btn" type="button" data-count="132" aria-pressed="false">♡ <span>132</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gear">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="天堂无人极品·重甲护肩的金属包边与磨损细节" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">极品装备</span>
+            <h3>沉铁护肩 · 磨损本身就是一种证明</h3>
+            <p>边缘磨损层次清晰，说明其经历过完整使用周期。天堂无人极品认为，无人极品的价值不仅在于完好，也在于可追溯的痕迹。</p>
+            <div class="card-foot">
+              <span>典藏编号 TT-0146</span>
+              <button class="like-btn" type="button" data-count="47" aria-pressed="false">♡ <span>47</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="item">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="天堂无人极品·记忆芯片类稀有道具的电路纹理特写" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">稀有道具</span>
+            <h3>回声芯片 · 被低估的叙事载体</h3>
+            <p>芯片中封存的片段信息难以复现，正因如此成为无人极品中的研究热门。天堂无人极品为其建立了独立的读取记录档案。</p>
+            <div class="card-foot">
+              <span>典藏编号 TT-0233</span>
+              <button class="like-btn" type="button" data-count="73" aria-pressed="false">♡ <span>73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="memo">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="天堂无人极品·藏家手账与鉴赏笔记平铺展示" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">纪念藏品</span>
+            <h3>藏家手账 · 一页页无人极品清单</h3>
+            <p>来自早期成员的亲笔记录，包含数十件无人极品的发现过程。天堂无人极品将其数字化归档，供社群成员查阅参考。</p>
+            <div class="card-foot">
+              <span>典藏编号 TT-0058</span>
+              <button class="like-btn" type="button" data-count="98" aria-pressed="false">♡ <span>98</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / features -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">鉴赏指南</p>
+        <h2 id="guide-title">天堂无人极品的四步鉴赏方法</h2>
+        <p>无人极品的判断需要耐心与比对。我们把长期实践沉淀为四个步骤，帮助藏家从外观、来源、稀缺度与情感价值四个维度建立完整认知。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <span class="num">STEP 01</span>
+          <h3>外观特征比对</h3>
+          <p>观察纹理、包边与附魔节点的完整度，与天堂无人极品档案库中的同类条目交叉比对，确认是否为已知稀有形态。</p>
+        </div>
+        <div class="feature">
+          <span class="num">STEP 02</span>
+          <h3>来源链条核查</h3>
+          <p>梳理无人极品的流转路径与持有记录。来源清晰的藏品，在后期研究与社群交流中往往更具说服力。</p>
+        </div>
+        <div class="feature">
+          <span class="num">STEP 03</span>
+          <h3>稀缺度评估</h3>
+          <p>结合版本周期、产出方式与现存数量综合判断。天堂无人极品坚持用数据说话，避免仅凭热度下结论。</p>
+        </div>
+        <div class="feature">
+          <span class="num">STEP 04</span>
+          <h3>情感价值确认</h3>
+          <p>无人极品之所以动人，往往因为背后有一段个人记忆。我们鼓励藏家记录故事，让藏品拥有可被讲述的生命。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey -->
+  <section id="journey" class="alt-bg" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">品牌历程</p>
+        <h2 id="journey-title">从兴趣小组到无人极品典藏体系</h2>
+        <p>天堂无人极品的成长，来自一群对冷门稀有物保持长期好奇的人。几个关键节点，记录了品牌逐步成型的过程。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2017-04">2017 · 春</time>
+          <h3>无人极品兴趣小组成立</h3>
+          <p>最初的七位成员在线上分享各自收藏的冷门装备，天堂无人极品的名称首次出现在内部交流笔记中。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2019-09">2019 · 秋</time>
+          <h3>首份无人极品分级草案发布</h3>
+          <p>团队整理出第一版稀有度分级框架，覆盖装备与道具两大方向，为后续典藏档案库奠定基础。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2022-06">2022 · 夏</time>
+          <h3>线下典藏空间开放</h3>
+          <p>天堂无人极品在城南设立首个实体典藏空间，定期陈列无人极品精选，并举办小型藏家交流会。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2025-11">2025 · 冬</time>
+          <h3>典藏档案库突破千条</h3>
+          <p>经过持续整理与社群共建，天堂无人极品档案库收录条目超过一千二百条，成为无人极品研究的重要参考。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10">2026 · 秋</time>
+          <h3>年度无人极品观察报告启动</h3>
+          <p>品牌宣布启动年度观察计划，系统记录无人极品的流通变化与社群关注方向，为藏家提供长期参考。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">常见问答</p>
+        <h2 id="faq-title">关于天堂无人极品的常见问题</h2>
+        <p>我们整理了藏家最常提出的问题，帮助你更快了解无人极品的收藏方式与品牌服务。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">什么是无人极品？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>无人极品指流通度较低、但完整度与稀有特征突出的装备或道具。它们未必被大众熟知，却在天堂无人极品的档案体系中拥有明确记录与研究价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何加入天堂无人极品社群？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可在页面下方填写订阅信息，或在社群互动区留言说明收藏方向。工作人员会在一至两个工作日内联系，并邀请你参与线上分享与线下见面会。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">典藏档案库会定期更新吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。天堂无人极品每月整理新增条目，并在季度末发布阶段性观察摘要，帮助藏家掌握无人极品的流通与关注变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否可以携带藏品到店鉴赏？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。建议提前预约鉴赏时段，并携带可说明来源的材料。天堂无人极品顾问会现场完成外观比对与基础记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">品牌是否提供收藏方向建议？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>提供。我们会结合你的兴趣、预算与已有藏品，给出无人极品的收藏方向建议，并推荐可关注的档案条目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section id="community" aria-labelledby="community-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">社群互动</p>
+        <h2 id="community-title">与藏家一起，聊聊无人极品</h2>
+        <p>天堂无人极品社群每天都有新的发现与讨论。留下你的订阅信息，或展开下方评论查看近期交流内容。</p>
+      </div>
+
+      <div class="cta-band">
+        <div>
+          <h2>订阅无人极品月度观察</h2>
+          <p>每月一封，包含新增典藏条目、稀有度解析与线下活动预告，不打扰、不堆砌。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" class="skip">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入邮箱地址" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="comments" style="margin-top:2.2rem">
+        <button class="mini-btn" id="toggleComments" type="button" aria-expanded="false">展开更多评论（3）</button>
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">藏</span><b>南城藏家</b><span>2026-11-28</span></div>
+          <p>在天堂无人极品档案里对上了我那把长刃的纹理编号，终于知道它的稀有形态来历，很踏实。</p>
+          <div class="comment-actions"><button class="mini-btn copy-btn" type="button" data-link="https://www.tiantangwurenjipin.com/#collection">复制链接</button></div>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">拾</span><b>拾光者</b><span>2026-11-30</span></div>
+          <p>无人极品这个方向确实需要耐心。参加过一次线下见面会，交流氛围比想象中专业很多，学到了不少比对方法。</p>
+          <div class="comment-actions"><button class="mini-btn copy-btn" type="button" data-link="https://www.tiantangwurenjipin.com/#guide">复制链接</button></div>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">临</span><b>临江客</b><span>2026-12-01</span></div>
+          <p>希望天堂无人极品能继续更新观察报告，尤其想看看稀有道具那部分的流通记录。</p>
+          <div class="comment-actions"><button class="mini-btn copy-btn" type="button" data-link="https://www.tiantangwurenjipin.com/#journey">复制链接</button></div>
+        </div>
+        <div class="comment hidden-comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">北</span><b>北岸旧友</b><span>2026-12-02</span></div>
+          <p>第一次知道无人极品还能这样系统建档，回去就把手头的几件冷门道具整理了一下。</p>
+          <div class="comment-actions"><button class="mini-btn copy-btn" type="button" data-link="https://www.tiantangwurenjipin.com/#about">复制链接</button></div>
+        </div>
+        <div class="comment hidden-comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">七</span><b>七号档案</b><span>2026-12-02</span></div>
+          <p>星屑结晶那条写得很克制，没有夸张，符合天堂无人极品一贯的风格，点赞。</p>
+          <div class="comment-actions"><button class="mini-btn copy-btn" type="button" data-link="https://www.tiantangwurenjipin.com/#collection">复制链接</button></div>
+        </div>
+        <div class="comment hidden-comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">迟</span><b>迟到的信</b><span>2026-12-03</span></div>
+          <p>已经在等下一期线下活动了，希望多留一点自由交流时间，大家带来的人不少。</p>
+          <div class="comment-actions"><button class="mini-btn copy-btn" type="button" data-link="https://www.tiantangwurenjipin.com/#community">复制链接</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">天</span>天堂无人极品</div>
+        <p>专注无人极品装备与稀有道具的典藏、鉴赏与社群共建，让每一件冷门稀有都被认真记录。</p>
+        <p>典藏空间：城南文华路 27 号 · 周三至周日 10:00–18:00</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#collection">极品典藏</a></li>
+          <li><a href="#guide">鉴赏指南</a></li>
+          <li><a href="#journey">品牌历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#community">订阅观察</a></li>
+          <li><a href="#community">社群互动</a></li>
+          <li><a href="#collection">典藏档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li><a href="mailto:hello@tiantangwurenjipin.com">hello@tiantangwurenjipin.com</a></li>
+          <li><a href="tel:+8600000000000">+86 000 0000 0000</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天堂无人极品 · 保留所有权利</span>
+      <span>无人极品典藏 · 稀有道具研究 · 藏家社群</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* Card filtering */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? 'flex' : 'none';
+      });
+    });
+  });
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已加入你的喜爱典藏' : '已取消喜爱');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var willOpen = !item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(willOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Comments expand */
+  var toggleComments = document.getElementById('toggleComments');
+  toggleComments.addEventListener('click', function(){
+    var open = toggleComments.getAttribute('aria-expanded') === 'true';
+    document.querySelectorAll('.hidden-comment').forEach(function(c){
+      c.style.display = open ? 'none' : 'block';
+    });
+    toggleComments.setAttribute('aria-expanded', open ? 'false' : 'true');
+    toggleComments.textContent = open ? '展开更多评论（3）' : '收起评论';
+  });
+  document.querySelectorAll('.hidden-comment').forEach(function(c){ c.style.display = 'none'; });
+
+  /* Copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link');
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        showToast('链接已复制：' + link);
+      }
+    });
+  });
+
+  /* Subscribe form */
+  var subForm = document.getElementById('subForm');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      formNote.textContent = '请输入有效的邮箱地址。';
+      formNote.style.color = '#ffd9a5';
+      return;
+    }
+    formNote.textContent = '订阅成功，感谢关注天堂无人极品。';
+    formNote.style.color = '#d3efeb';
+    showToast('订阅成功，月度观察将发送至你的邮箱');
+    subForm.reset();
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* Active nav highlight */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav a');
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(function(s){ observer.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
